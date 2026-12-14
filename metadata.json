@@ -1,0 +1,6 @@
+{
+  "name": "CV Tailor AI",
+  "description": "Adapta tu CV a cada oferta laboral en segundos, optimizándolo para sistemas ATS en español o inglés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
